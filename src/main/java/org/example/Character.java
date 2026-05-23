@@ -13,7 +13,7 @@ public class Character {
         this.level = level;
     }
 
-    // Getters for JavaFX TableView data mapping
+
     public int getId() { return id; }
     public String getName() { return name; }
     public String getPath() { return path; }

@@ -22,7 +22,7 @@ public class SecondaryController {
 
     @FXML
     public void initialize() {
-        // Tie TableView columns to our Character object methods
+
         colId.setCellValueFactory(new PropertyValueFactory<>("id"));
         colName.setCellValueFactory(new PropertyValueFactory<>("name"));
         colPath.setCellValueFactory(new PropertyValueFactory<>("path"));
@@ -47,7 +47,7 @@ public class SecondaryController {
                 ));
             }
 
-            // Render rows to screen
+
             characterTable.setItems(characterList);
 
         } catch (Exception e) {
